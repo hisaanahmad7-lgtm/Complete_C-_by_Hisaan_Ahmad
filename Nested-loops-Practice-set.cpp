@@ -120,7 +120,7 @@ int main() {
         cout << endl;
     }
 
-    for (int i = n - 1; i >= 1; i--) {
+    for (int i = n; i>=1; i--) {
         for (int s = 1; s <= n - i; s++) {
             cout << " ";
         }
@@ -132,7 +132,6 @@ int main() {
         }
         cout << endl;
     }
-
 
     cout<<endl;
     for (int i = n; i >= 1; i--) {
