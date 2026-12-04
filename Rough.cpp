@@ -119,28 +119,78 @@
 // }
 
 
+// #include <iostream>
+// #include <iomanip>
+
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cout << "Enter N: ";
+//     cin >> n;
+
+//     for (int i = 1; i <=n; i++){
+//         for (int j = 0; j <= n - i; j++)
+//         {
+//             cout<<" ";
+//         }
+
+//         for (int k = 1; k <= 2 * i - 1; k++)
+//         {
+//             cout << "*";
+//         }
+//         cout << endl;
+//     }
+    
+//     return 0;
+// }
+
 #include <iostream>
 #include <iomanip>
 
 using namespace std;
 
+// void greetBirthDay(string name, int age) {
+//     cout << "Happy Birthday, " << name << "! You are now " << age << " years old." << endl;
+// }
+
 int main() {
-    int n;
-    cout << "Enter N: ";
-    cin >> n;
 
-    for (int i = 1; i <=n; i++){
-        for (int j = 0; j <= n - i; j++)
-        {
-            cout<<" ";
-        }
+    string name;
+    int year_of_birth;
+    int month_of_birth;
+    int day_of_birth;
+    int chng_in_mnth = 0;
 
-        for (int k = 1; k <= 2 * i - 1; k++)
-        {
-            cout << "*";
-        }
-        cout << endl;
+
+    cout<<"ENter your name: ";
+    // cin>>name;
+    getline(cin , name);
+    cout<<"Enter your Date of Birth in year(2000______2010): ";
+    cin>>year_of_birth;
+    cout<<"Enter your Date of Birth in month(1______12): ";
+    cin>>month_of_birth;
+    cout<<"Enter your Date of Birth in day(1______31): ";
+    int curent_year = 2026 - year_of_birth;
+    chng_in_mnth = month_of_birth - 9;
+
+
+    // cin>>year_of_birth>>month_of_birth>>day_of_birth;
+    if(month_of_birth < 9){
+        int temp = 12 - month_of_birth;
+        chng_in_mnth = temp + 9;
+        cout<<"It mean that your parents did it in "<<chng_in_mnth<<" months"<<endl;
     }
+    // else if(month_of_birth == 9 && day_of_birth < 15){
+    //     curent_year--;
+    // }
+    else{
+        curent_year;
+    
+    cout<<"It mean that your parents did it in "<<chng_in_mnth<<" months"<<endl;
+    }
+    cout << "Happy Birthday, " << name << "! You are now " << curent_year << " years old." << endl;
+
     
     return 0;
 }

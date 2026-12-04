@@ -3,6 +3,11 @@
 
 using namespace std;
 
+
+/*
+in python we use *args and **kwargs to pass variable number of arguments to a function. In C++, we can achieve similar functionality using variadic templates. Variadic templates allow us to define functions that can take a variable number of arguments of different types.*/
+
+
 template <typename T>
 T sum_of_Two_numbers(T a, T b) {
     return a + b;
