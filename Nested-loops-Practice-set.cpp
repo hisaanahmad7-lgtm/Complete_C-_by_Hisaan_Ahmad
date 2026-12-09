@@ -1,7 +1,9 @@
 #include <iostream>
 #include <iomanip>
 
-using namespace std;
+using std::cin;
+using std::cout;
+using std::endl;
 
 int main() {
     int n;
@@ -171,5 +173,21 @@ int main() {
         cout << endl;
     }
 
+
+    int num_of_rows = 5;
+    for (int i = 1; i <= num_of_rows; i++) {
+        for (char j = 'a'; j <= i+'a'-1; j++) {
+            cout << j;
+        }
+        cout<<endl;
+    }
+
+
+    for (int i = num_of_rows; i >= 1; i--) {
+        for (char j = 'a'; j <= i+'a'-1; j++) {
+            cout << j;
+        }
+        cout<<endl;
+    }
     return 0;
 }

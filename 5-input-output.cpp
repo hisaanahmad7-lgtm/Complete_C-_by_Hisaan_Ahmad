@@ -19,7 +19,7 @@ int main(){
     cout<<"Enter 2 values";
     cin>>a1>>a2;
     cout<<"The given char is "<<a1 + a2<<endl;
-    return 0;
+    // return 0;
 
 
 
