@@ -1,6 +1,6 @@
 #include <iostream>
 #include <iomanip>
-
+#include <vector>
 using namespace std;
 
 int main() {
@@ -30,6 +30,8 @@ int main() {
     cout<<endl;
     cout<<hisaan_array[0]<<endl<<hisaan_array[1]<<endl<<hisaan_array[2]<<endl<<hisaan_array[3]<<endl<<hisaan_array[4]<<endl<<hisaan_array[5]<<endl;
 
+
+    
 
     // Printing marks by using for loop 
     cout<<endl;
@@ -85,5 +87,22 @@ for ( int i = 0; i <7; i++)
 
 }
 cout<<sum;
+
+
+
+
+vector<int> myVector = {22 , 3 , 55 ,6 ,  77 , 88 , 55};
+int sum1 = 0;
+
+myVector.push_back(100);
+myVector.pop_back();
+cout<<myVector.front()<<endl;
+cout<<myVector.back()<<endl;
+
+for ( int i = 0; i < myVector.size(); i++)
+{
+    sum1 = myVector[i];
+}
+cout<<sum1;
     return 0;
 }
