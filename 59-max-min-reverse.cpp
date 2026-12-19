@@ -5,23 +5,20 @@ using namespace std;
 
 int main() {
     int n;
-    cout << "How many terms you need:  ";
+    cout << "How many terms you need: ";
     cin >> n;
-    
-    int previous = 0;
-    int count = 1; 
 
-    for(int i = 1 ; i < n ; i+=2){
-        cout << previous << " " << count << " "; 
-        previous = previous + count;
-        count = previous + count;
+    int first = 0, second = 1, nextTerm;
+
+    for (int i = 1; i <= n; i++) {
+        cout << first << " ";
+        nextTerm = first + second;
+        first = second;
+        second = nextTerm;
     }
 
-    if (n % 2 != 0) {
-        cout << previous;
-        cout << "\nFabo of given number is:" << previous;
-    } else {
-        cout << "\nFabo of given number is:" << (count - previous); 
+    if (n > 0) {
+        cout << "\nFabo of given number is: " << first;
     }
 
 
