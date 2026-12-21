@@ -58,18 +58,30 @@ int main() {
         cout << arr[i] << " ";
     }
 
-
+    //Finding greater and smaller Number in array
     cout<<endl;
     int newarr[] = {14, 20, 2, 3, 40, 5};
     sort(newarr, newarr + 6);
-    // cout<<newarr[0]<<endl;
     for (int q = 5; q>=0; q--)
     {
         cout<<newarr[5]<<endl;
-        // cout << newarr[q] << " ";
     }
-    // cout<<newarr[0]<<endl;
-    
 
+
+
+
+
+
+
+    int myarr2[] = {14, 20, 2, 3, 40, 5};
+    int sum = 0;
+    int avg = 0;
+    for(int l = 0 ; l<=5; l++)
+    {
+        sum = sum + myarr2[l];
+    }
+    avg = sum / 6;
+    cout << "Sum: " << sum << endl;
+    cout << "Average: " << avg << endl;
     return 0;
 }
