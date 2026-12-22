@@ -72,6 +72,39 @@ int main() {
 
 
 
+int arrss[] = {14, 20, 2, 3, 40, 5};
+
+    for (int i = 0; i < 3; i++) {
+        int temp = arrss[i];
+        arrss[i] = arrss[5 - i];
+        arrss[5 - i] = temp;
+    }
+
+    cout << "Reverse array: ";
+    for (int i = 0; i < 6; i++) {
+        cout << arrss[i] << " ";
+    }
+
+
+
+
+    string num;
+    cout << "Enter a number: ";
+    cin >> num;
+
+    string ulta = num;
+    reverse(ulta.begin(), ulta.end());
+
+    if (num == ulta) {
+        cout << "Num is palindrome";
+    } else {
+        cout << "Not palindrome";
+    }
+
+
+
+    
+
 
     int myarr2[] = {14, 20, 2, 3, 40, 5};
     int sum = 0;
