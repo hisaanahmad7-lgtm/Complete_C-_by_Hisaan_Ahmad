@@ -103,7 +103,28 @@ int arrss[] = {14, 20, 2, 3, 40, 5};
 
 
 
-    
+
+    int n;
+    int ultraarr[100];
+
+    cout << "Enter array size (1 to 100): ";
+    cin >> n;
+
+    if (n < 1 || n > 100) {
+        cout << "Invalid size";
+        return 0;
+    }
+    cout << "Enter " << n << " numbers: ";
+    for (int i = 0; i < n; i++) {
+        cin >> ultraarr[i];
+    }
+    if (n % 2 == 1) {
+        cout << "Center number: " << ultraarr[n / 2];
+    } else {
+        cout << "Center numbers: " << ultraarr[n / 2 - 1] << " and " << ultraarr[n / 2];
+    }
+
+
 
 
     int myarr2[] = {14, 20, 2, 3, 40, 5};
