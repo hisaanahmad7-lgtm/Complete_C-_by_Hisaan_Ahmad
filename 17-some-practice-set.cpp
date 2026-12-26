@@ -39,6 +39,8 @@ int main() {
 
 
     student std1 = {"M.Hisaan Ahamd" , 12 , 'A' , 3.9};
+    std1.name = "Ali Raza"; 
+    cout<<"The Modify name of student is.... "<<std1.name<<endl;
     cout<<"The name of student is "<<std1.name<<endl<<" The age of student is "<<std1.age<<endl<<" The grade of student is "<<std1.grade<<endl<<" The GPA pf student is "<<std1.cgpa<<endl;
     return 0;
 
