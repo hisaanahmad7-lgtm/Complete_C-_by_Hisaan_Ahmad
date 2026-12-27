@@ -162,7 +162,7 @@ int arrss[] = {14, 20, 2, 3, 40, 5};
 
 
     
-    return 0;int againarr[10] = {0}, x, position = 0;
+    int againarr[10] = {0}, x, position = 0;
 
     cout << "Enter 10 integers: ";
     for (int i = 0; i < 10; i++) {
@@ -170,7 +170,67 @@ int arrss[] = {14, 20, 2, 3, 40, 5};
         if (x != 0) 
             againarr[position++] = x;
     }
-
     cout << "Updated array: ";
     for (int i = 0; i < 10; i++) cout << againarr[i] << " ";
+
+
+
+
+
+
+    int Hisaan_arr[11];
+    int Hisaan_sum = 0;
+    cout << "Enter 11 different numbers from 1 to 12: ";
+    for (int i = 0; i < 11; i++) {
+        cin >> Hisaan_arr[i];
+        Hisaan_sum += Hisaan_arr[i];
+    }
+    cout << "Missing number: " << 78 - Hisaan_sum << endl;
+
+
+
+
+
+    int Num_arr[10];
+    int index;
+    cout << "Enter 10 integers: ";
+    for (int i = 0; i < 10; i++) {
+        cin >> Num_arr[i];
+    }
+
+    cout << "Enter index (0 to 9): ";
+    cin >> index;
+
+    if (index >= 0 && index < 10) {
+        cout << "Value at index " << index << " is: " << Num_arr[index] << endl;
+    } else {
+        cout << "Invalid index" << endl;
+    }
+
+
+
+
+    int Great_arr[10];
+    int value;
+    bool found = false;
+
+    cout << "Enter 10 integers: ";
+    for (int i = 0; i < 10; i++) {
+        cin >> Great_arr[i];
+    }
+
+    cout << "Enter value to find: ";
+    cin >> value;
+
+    for (int i = 0; i < 10; i++) {
+        if (Great_arr[i] == value) {
+            cout << "Value found at index: " << i << endl;
+            found = true;
+        }
+    }
+
+    if (!found) {
+        cout << "Value not found" << endl;
+    }
+    return 0;
 }
