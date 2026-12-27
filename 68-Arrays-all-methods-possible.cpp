@@ -143,22 +143,34 @@ int arrss[] = {14, 20, 2, 3, 40, 5};
 
 
 
-
-int largest = arr[0];
-int NewGoodArray[] = {14, 20, 2, 3, 40, 5, 11, 12 , 77 , 88 , 99 , 100};
-for(int x = 0 ; x<=11 ; x++){
-    if(NewGoodArray[x] > largest){
-        largest = NewGoodArray[x];
-    }
-}
-int second = INT_MIN;
-    for (int i = 0; i < 10; i++) {
-        if (NewGoodArray[i] != largest && NewGoodArray[i] > second) {
-            second = NewGoodArray[i];
+    int largest = arr[0];
+    int NewGoodArray[] = {14, 20, 2, 3, 40, 5, 11, 12 , 77 , 88 , 99 , 100};
+    for(int x = 0 ; x<=11 ; x++){
+        if(NewGoodArray[x] > largest){
+            largest = NewGoodArray[x];
         }
     }
-cout << "Largest number in array: " << largest << endl;
-cout << "Second largest number in array: " << second << endl;
+    int second = INT_MIN;
+        for (int i = 0; i < 10; i++) {
+            if (NewGoodArray[i] != largest && NewGoodArray[i] > second) {
+                second = NewGoodArray[i];
+            }
+        }
+    cout << "Largest number in array: " << largest << endl;
+    cout << "Second largest number in array: " << second << endl;
 
-    return 0;
+
+
+    
+    return 0;int againarr[10] = {0}, x, position = 0;
+
+    cout << "Enter 10 integers: ";
+    for (int i = 0; i < 10; i++) {
+        cin >> x;
+        if (x != 0) 
+            againarr[position++] = x;
+    }
+
+    cout << "Updated array: ";
+    for (int i = 0; i < 10; i++) cout << againarr[i] << " ";
 }
