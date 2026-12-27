@@ -14,11 +14,11 @@ int main() {
 
     marks["Ali"] = 90;
 
-    // if (marks.find("Ahmed") != marks.end()) {
-    //     cout << "Ahmed found with marks: " << marks["Ahmed"] << endl;
-    // } else {
-    //     cout << "Ahmed not found" << endl;
-    // }
+    if (marks.find("Ahmed") != marks.end()) {
+        cout << "Ahmed found with marks: " << marks["Ahmed"] << endl;
+    } else {
+        cout << "Ahmed not found" << endl;
+    }
 
     marks.erase("Ahmed");
 
