@@ -1,5 +1,6 @@
 #include <iostream>
 #include <algorithm>
+#include<climits>
 using namespace std;
 
 int main() {
@@ -137,5 +138,27 @@ int arrss[] = {14, 20, 2, 3, 40, 5};
     avg = sum / 6;
     cout << "Sum: " << sum << endl;
     cout << "Average: " << avg << endl;
+
+
+
+
+
+
+int largest = arr[0];
+int NewGoodArray[] = {14, 20, 2, 3, 40, 5, 11, 12 , 77 , 88 , 99 , 100};
+for(int x = 0 ; x<=11 ; x++){
+    if(NewGoodArray[x] > largest){
+        largest = NewGoodArray[x];
+    }
+}
+int second = INT_MIN;
+    for (int i = 0; i < 10; i++) {
+        if (NewGoodArray[i] != largest && NewGoodArray[i] > second) {
+            second = NewGoodArray[i];
+        }
+    }
+cout << "Largest number in array: " << largest << endl;
+cout << "Second largest number in array: " << second << endl;
+
     return 0;
 }

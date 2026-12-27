@@ -4,6 +4,9 @@ using namespace std;
 
 int main() {
     string s = "Hello World";
+    string name = "Muhammad Hisaan Ahmad";
+    name.replace(7 , 5 , "Ali");
+    cout<<"The name after replacing is : "<<name<<endl;
 
     cout << "Length: " << s.length() << endl;
     cout << "At 0: " << s.at(0) << endl;
